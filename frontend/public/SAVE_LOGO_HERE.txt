@@ -1,0 +1,19 @@
+INSTRUCTIONS TO ADD YOUR SKILLSYNC LOGO
+========================================
+
+Please save your SkillSync logo image in this folder as:
+
+    skillsync-logo.png
+
+The logo should be:
+- PNG format (with transparent background preferred)
+- Approximately 400x400 pixels or larger
+- The image from your screenshot showing the SkillSync branding
+
+Once you save the file here, refresh your browser at http://localhost:5173
+and the logo will automatically appear on the login page!
+
+If the logo doesn't appear, make sure:
+1. The filename is exactly: skillsync-logo.png (lowercase)
+2. The file is in the frontend/public/ folder
+3. You've refreshed the browser (Ctrl+F5 or Cmd+Shift+R)

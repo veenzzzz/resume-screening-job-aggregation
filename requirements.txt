@@ -1,0 +1,14 @@
+streamlit
+pdfplumber
+PyPDF2
+pdfminer.six
+docx2txt
+sentence-transformers
+scikit-learn
+spacy
+pandas
+openpyxl
+fastapi
+uvicorn
+python-multipart
+pylatex
